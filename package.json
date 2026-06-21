@@ -1,0 +1,30 @@
+{
+  "name": "melody-ppk-app",
+  "version": "1.0.0",
+  "description": "Platform Latihan Soal PPK dengan Next.js & NestJS",
+  "scripts": {
+    "dev": "node run-dev.js",
+    "dev:frontend": "next dev src/frontend -p 3000",
+    "dev:backend": "nest start --watch -p tsconfig.backend.json",
+    "build:frontend": "next build src/frontend",
+    "build:backend": "nest build -p tsconfig.backend.json",
+    "install:all": "npm install"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
